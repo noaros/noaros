@@ -1,4 +1,4 @@
-### Embedded software engineer
+### Embedded Software Engineer
 
 Bare-metal STM32 firmware, RTOS and embedded Linux, plus AI/ML.
 
